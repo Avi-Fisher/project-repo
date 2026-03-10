@@ -1,0 +1,3 @@
+id,agentCode,fullName,passwordHash,role,createdAt
+01,111,avi-fisher,$2b$10$vuJheO2B7YcgBGRiJ.EVsO24IzA.bAvDRKELQ3as9eoTodvbAGct6,admin,01/12/2010
+02,222,david-f,$2b$10$vuJheO2B7YcgBGRiJ.EVsO24IzA.bAvDRKELQ3as9eoTodvbAGct6,agent,99/99/9999
