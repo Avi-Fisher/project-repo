@@ -14,7 +14,7 @@ router.get("/",(req,res)=>{
 
 router.get("/:id",(req,res)=>{
     try{
-
+        
     }catch(err){
         console.error(err.message)
     }
